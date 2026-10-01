@@ -443,7 +443,17 @@
          <content src="texts/L00014.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03102" playOrder="42">
+      <navPoint id="L00015" playOrder="42">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [22. oder 23]. 5. 1891</text>
+            </navLabel>
+         
+         <content src="texts/L00015.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03102" playOrder="43">
          
          <navLabel>
             
@@ -451,16 +461,6 @@
             </navLabel>
          
          <content src="texts/L03102.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00015" playOrder="43">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 23. 5. 1891</text>
-            </navLabel>
-         
-         <content src="texts/L00015.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00016" playOrder="44">
@@ -547,23 +547,13 @@
          
          <navLabel>
             
-            <text>Paul Goldmann an Arthur Schnitzler, 30. 6. 1891</text>
+            <text>Paul Goldmann an Arthur Schnitzler, [29. oder 30]. 6. 1891</text>
             </navLabel>
          
          <content src="texts/L02665.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02666" playOrder="53">
-         
-         <navLabel>
-            
-            <text>Paul Goldmann an Arthur Schnitzler, 5. 7. 1891</text>
-            </navLabel>
-         
-         <content src="texts/L02666.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L03183" playOrder="54">
+      <navPoint id="L03183" playOrder="53">
          
          <navLabel>
             
@@ -573,7 +563,7 @@
          <content src="texts/L03183.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00022" playOrder="55">
+      <navPoint id="L00022" playOrder="54">
          
          <navLabel>
             
@@ -582,6 +572,16 @@
             </navLabel>
          
          <content src="texts/L00022.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L02666" playOrder="55">
+         
+         <navLabel>
+            
+            <text>Paul Goldmann an Arthur Schnitzler, 6. 7. 1891</text>
+            </navLabel>
+         
+         <content src="texts/L02666.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00023" playOrder="56">
@@ -709,7 +709,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 14. 8. 1891</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [13. oder 14]. 8. 1891</text>
             </navLabel>
          
          <content src="texts/L00033.xhtml"></content>
@@ -839,7 +839,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 22. 9. 1891</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [21. oder 22]. 9. 1891</text>
             </navLabel>
          
          <content src="texts/L00041.xhtml"></content>
@@ -911,7 +911,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 21. 11. 1891</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [20. oder 21]. 11. 1891</text>
             </navLabel>
          
          <content src="texts/L00045.xhtml"></content>
@@ -937,7 +937,17 @@
          <content src="texts/L02672.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02673" playOrder="91">
+      <navPoint id="L00046" playOrder="91">
+         
+         <navLabel>
+            
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [3. oder 4]. 12. 1891</text>
+            </navLabel>
+         
+         <content src="texts/L00046.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L02673" playOrder="92">
          
          <navLabel>
             
@@ -945,16 +955,6 @@
             </navLabel>
          
          <content src="texts/L02673.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00046" playOrder="92">
-         
-         <navLabel>
-            
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 4. 12. 1891</text>
-            </navLabel>
-         
-         <content src="texts/L00046.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00047" playOrder="93">
@@ -1002,7 +1002,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 12. 12. 1891</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [11. oder 12]. 12. 1891</text>
             </navLabel>
          
          <content src="texts/L00051.xhtml"></content>
@@ -1133,7 +1133,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 12. 1. 1892</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [11. oder 12]. 1. 1892</text>
             </navLabel>
          
          <content src="texts/L00060.xhtml"></content>
@@ -1200,7 +1200,27 @@
          <content src="texts/L00065.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00066" playOrder="117">
+      <navPoint id="L00068" playOrder="117">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Hugo von Hofmannsthal, [31. 1.? 1892]</text>
+            </navLabel>
+         
+         <content src="texts/L00068.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00069" playOrder="118">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [31. 1.?] 1892</text>
+            </navLabel>
+         
+         <content src="texts/L00069.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00066" playOrder="119">
          
          <navLabel>
             
@@ -1208,26 +1228,6 @@
             </navLabel>
          
          <content src="texts/L00066.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00068" playOrder="118">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Hugo von Hofmannsthal, [1.? 2. 1892]</text>
-            </navLabel>
-         
-         <content src="texts/L00068.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00069" playOrder="119">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 1. 2. 1892</text>
-            </navLabel>
-         
-         <content src="texts/L00069.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00070" playOrder="120">
@@ -2790,7 +2790,7 @@
          
          <navLabel>
             
-            <text>Joseph Victor Widmann an Arthur Schnitzler, 26. 3. 1893</text>
+            <text>Joseph Victor Widmann an Arthur Schnitzler, [25. oder 26.] 3. 1893</text>
             </navLabel>
          
          <content src="texts/L00193.xhtml"></content>
@@ -2810,7 +2810,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 3. 4. 1893</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 2. 4. 1893</text>
             </navLabel>
          
          <content src="texts/L00195.xhtml"></content>
@@ -2896,7 +2896,17 @@
          <content src="texts/L00203.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00204" playOrder="286">
+      <navPoint id="L03121" playOrder="286">
+         
+         <navLabel>
+            
+            <text>Felix Salten an Arthur Schnitzler, [29. oder 30]. 4. 1893</text>
+            </navLabel>
+         
+         <content src="texts/L03121.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00204" playOrder="287">
          
          <navLabel>
             
@@ -2906,7 +2916,7 @@
          <content src="texts/L00204.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00205" playOrder="287">
+      <navPoint id="L00205" playOrder="288">
          
          <navLabel>
             
@@ -2914,16 +2924,6 @@
             </navLabel>
          
          <content src="texts/L00205.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L03121" playOrder="288">
-         
-         <navLabel>
-            
-            <text>Felix Salten an Arthur Schnitzler, 30. 4. 1893</text>
-            </navLabel>
-         
-         <content src="texts/L03121.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00206" playOrder="289">
@@ -3312,7 +3312,17 @@
          <content src="texts/L00234.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00235" playOrder="327">
+      <navPoint id="L02959" playOrder="327">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Felix Salten, [8. oder 9]. 7. 1893</text>
+            </navLabel>
+         
+         <content src="texts/L02959.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00235" playOrder="328">
          
          <navLabel>
             
@@ -3321,16 +3331,6 @@
             </navLabel>
          
          <content src="texts/L00235.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L02959" playOrder="328">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Felix Salten, 9. 7. 1893</text>
-            </navLabel>
-         
-         <content src="texts/L02959.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00236" playOrder="329">
@@ -3417,7 +3417,7 @@
          
          <navLabel>
             
-            <text>Karl Kraus an Arthur Schnitzler, 27. 7. 1893</text>
+            <text>Karl Kraus an Arthur Schnitzler, [26. oder 27]. 7. 1893</text>
             </navLabel>
          
          <content src="texts/L00244.xhtml"></content>
@@ -4520,7 +4520,17 @@
          <content src="texts/L02617.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03120" playOrder="447">
+      <navPoint id="L00316" playOrder="447">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [27. oder 28]. 4. 1894</text>
+            </navLabel>
+         
+         <content src="texts/L00316.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03120" playOrder="448">
          
          <navLabel>
             
@@ -4528,16 +4538,6 @@
             </navLabel>
          
          <content src="texts/L03120.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00316" playOrder="448">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 28. 4. 1894</text>
-            </navLabel>
-         
-         <content src="texts/L00316.xhtml"></content>
          </navPoint>
       
       <navPoint id="L03135" playOrder="449">
@@ -5199,23 +5199,13 @@
          
          <navLabel>
             
-            <text>Paul Goldmann an Arthur Schnitzler, [Mitte? August 1894]</text>
+            <text>Paul Goldmann an Arthur Schnitzler, [16?. 8. 1894]</text>
             </navLabel>
          
          <content src="texts/L02604.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00362" playOrder="515">
-         
-         <navLabel>
-            
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, [18. 8. 1894]</text>
-            </navLabel>
-         
-         <content src="texts/L00362.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00363" playOrder="516">
+      <navPoint id="L00363" playOrder="515">
          
          <navLabel>
             
@@ -5223,6 +5213,16 @@
             </navLabel>
          
          <content src="texts/L00363.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00362" playOrder="516">
+         
+         <navLabel>
+            
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [19?. 8. 1894]</text>
+            </navLabel>
+         
+         <content src="texts/L00362.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02606" playOrder="517">
@@ -5351,7 +5351,7 @@
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 15. 9. 1894</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [14. oder 15]. 9. 1894</text>
             </navLabel>
          
          <content src="texts/L00369.xhtml"></content>
@@ -5397,7 +5397,17 @@
          <content src="texts/L02614.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00372" playOrder="534">
+      <navPoint id="L00373" playOrder="534">
+         
+         <navLabel>
+            
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [zwischen 23. und 27.] 9. 1894</text>
+            </navLabel>
+         
+         <content src="texts/L00373.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00372" playOrder="535">
          
          <navLabel>
             
@@ -5405,16 +5415,6 @@
             </navLabel>
          
          <content src="texts/L00372.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00373" playOrder="535">
-         
-         <navLabel>
-            
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 2[6?]. 9. 1894</text>
-            </navLabel>
-         
-         <content src="texts/L00373.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00374" playOrder="536">
@@ -5491,13 +5491,24 @@
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 12. 10. 1894</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [11. oder
+               12]. 10. 1894</text>
             </navLabel>
          
          <content src="texts/L00381.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00382" playOrder="544">
+      <navPoint id="L00383" playOrder="544">
+         
+         <navLabel>
+            
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, 14. 10. 1894</text>
+            </navLabel>
+         
+         <content src="texts/L00383.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00382" playOrder="545">
          
          <navLabel>
             
@@ -5507,17 +5518,17 @@
          <content src="texts/L00382.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00383" playOrder="545">
+      <navPoint id="L00385" playOrder="546">
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 15. 10. 1894</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, 17. 10. 1894</text>
             </navLabel>
          
-         <content src="texts/L00383.xhtml"></content>
+         <content src="texts/L00385.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00384" playOrder="546">
+      <navPoint id="L00384" playOrder="547">
          
          <navLabel>
             
@@ -5525,16 +5536,6 @@
             </navLabel>
          
          <content src="texts/L00384.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00385" playOrder="547">
-         
-         <navLabel>
-            
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 18. 10. 1894</text>
-            </navLabel>
-         
-         <content src="texts/L00385.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00386" playOrder="548">
@@ -6203,7 +6204,7 @@
          
          <navLabel>
             
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 10. 4. 1895</text>
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [9. oder 10]. 4. 1895</text>
             </navLabel>
          
          <content src="texts/L00428.xhtml"></content>
@@ -6223,7 +6224,7 @@
          
          <navLabel>
             
-            <text>Friedrich M. Fels an Arthur Schnitzler, 23. 4. 1895</text>
+            <text>Friedrich M. Fels an Arthur Schnitzler, [22. oder 23]. 4. 1895</text>
             </navLabel>
          
          <content src="texts/L00430.xhtml"></content>
@@ -6463,7 +6464,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 7. 6. 1895</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 6. 6. 1895</text>
             </navLabel>
          
          <content src="texts/L00450.xhtml"></content>
@@ -6603,7 +6604,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 30. 6. 1895</text>
+            <text>Felix Salten an Arthur Schnitzler, [29. oder 30]. 6. 1895</text>
             </navLabel>
          
          <content src="texts/L03157.xhtml"></content>
@@ -6733,7 +6734,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 27. 7. 1895</text>
+            <text>Felix Salten an Arthur Schnitzler, [26. oder 27]. 7. 1895</text>
             </navLabel>
          
          <content src="texts/L03131.xhtml"></content>
@@ -6863,7 +6864,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 15. 8. 1895</text>
+            <text>Felix Salten an Arthur Schnitzler, [14. oder 15]. 8. 1895</text>
             </navLabel>
          
          <content src="texts/L03163.xhtml"></content>
@@ -7309,7 +7310,18 @@
          <content src="texts/L02752.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03039" playOrder="725">
+      <navPoint id="L00506" playOrder="725">
+         
+         <navLabel>
+            
+            <text>Friedrich M. Fels und Jenny Nordegg an Arthur Schnitzler,
+               [14. oder 15]. 10. 1895</text>
+            </navLabel>
+         
+         <content src="texts/L00506.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03039" playOrder="726">
          
          <navLabel>
             
@@ -7317,17 +7329,6 @@
             </navLabel>
          
          <content src="texts/L03039.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00506" playOrder="726">
-         
-         <navLabel>
-            
-            <text>Friedrich M. Fels und Jenny Nordegg an Arthur Schnitzler,
-               15. 10. 1895</text>
-            </navLabel>
-         
-         <content src="texts/L00506.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02753" playOrder="727">
@@ -7434,7 +7435,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 1[6.?] 11. 1895</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [15. oder 16.] 11. 1895</text>
             </navLabel>
          
          <content src="texts/L00513.xhtml"></content>
@@ -7534,7 +7535,7 @@
          
          <navLabel>
             
-            <text>Lou Andreas-Salomé an Arthur Schnitzler, 8. 12. 1895</text>
+            <text>Lou Andreas-Salomé an Arthur Schnitzler, [7. oder 8]. 12. 1895</text>
             </navLabel>
          
          <content src="texts/L00520.xhtml"></content>
@@ -7614,7 +7615,7 @@
          
          <navLabel>
             
-            <text>Lou Andreas-Salomé an Arthur Schnitzler, 27. 12. 1895</text>
+            <text>Lou Andreas-Salomé an Arthur Schnitzler, [26. oder 27]. 12. 1895</text>
             </navLabel>
          
          <content src="texts/L00524.xhtml"></content>
@@ -8402,7 +8403,17 @@
          <content src="texts/L00567.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00568" playOrder="834">
+      <navPoint id="L00569" playOrder="834">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [25. oder 26.] 7. 1896</text>
+            </navLabel>
+         
+         <content src="texts/L00569.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00568" playOrder="835">
          
          <navLabel>
             
@@ -8410,16 +8421,6 @@
             </navLabel>
          
          <content src="texts/L00568.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00569" playOrder="835">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 2[6?]. 7. 1896</text>
-            </navLabel>
-         
-         <content src="texts/L00569.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02783" playOrder="836">
@@ -8639,7 +8640,8 @@
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 5. 9. 1896</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [4. oder
+               5]. 9. 1896</text>
             </navLabel>
          
          <content src="texts/L00585.xhtml"></content>
@@ -8855,7 +8857,17 @@
          <content src="texts/L02786.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03704" playOrder="879">
+      <navPoint id="L00599" playOrder="879">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 28. 9. 1896</text>
+            </navLabel>
+         
+         <content src="texts/L00599.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03704" playOrder="880">
          
          <navLabel>
             
@@ -8863,16 +8875,6 @@
             </navLabel>
          
          <content src="texts/L03704.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00599" playOrder="880">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 29. 9. 1896</text>
-            </navLabel>
-         
-         <content src="texts/L00599.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00600" playOrder="881">
@@ -9120,7 +9122,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 9. 11. 1896</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [8. oder 9]. 11. 1896</text>
             </navLabel>
          
          <content src="texts/L00618.xhtml"></content>
@@ -10124,7 +10126,7 @@
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 20. 5. 1897</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, 22. 5. 1897</text>
             </navLabel>
          
          <content src="texts/L00680.xhtml"></content>
@@ -10464,7 +10466,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 17. 7. 1897</text>
+            <text>Felix Salten an Arthur Schnitzler, [16. oder 17]. 7. 1897</text>
             </navLabel>
          
          <content src="texts/L03269.xhtml"></content>
@@ -10665,7 +10667,7 @@
          
          <navLabel>
             
-            <text>Paul Goldmann an Arthur Schnitzler, 11. 8. 1897</text>
+            <text>Paul Goldmann an Arthur Schnitzler, [10. oder 11]. 8. 1897</text>
             </navLabel>
          
          <content src="texts/L02821.xhtml"></content>
@@ -10976,7 +10978,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 21. 10. 1897</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [20. oder 21]. 10. 1897</text>
             </navLabel>
          
          <content src="texts/L00733.xhtml"></content>
@@ -11156,7 +11158,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 30. 11. 1897</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 29. 11. 1897</text>
             </navLabel>
          
          <content src="texts/L00745.xhtml"></content>
@@ -11649,7 +11651,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 6. 3. 1898</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 5.. 3. 1898</text>
             </navLabel>
          
          <content src="texts/L00780.xhtml"></content>
@@ -11789,7 +11791,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 2. 4. 1898</text>
+            <text>Felix Salten an Arthur Schnitzler, [1. oder 2]. 4. 1898</text>
             </navLabel>
          
          <content src="texts/L03277.xhtml"></content>
@@ -12268,7 +12270,17 @@
          <content src="texts/L02853.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00826" playOrder="1219">
+      <navPoint id="L00827" playOrder="1219">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 2[3?]. 7. 1898</text>
+            </navLabel>
+         
+         <content src="texts/L00827.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00826" playOrder="1220">
          
          <navLabel>
             
@@ -12276,16 +12288,6 @@
             </navLabel>
          
          <content src="texts/L00826.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00827" playOrder="1220">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 24. 7. 1898</text>
-            </navLabel>
-         
-         <content src="texts/L00827.xhtml"></content>
          </navPoint>
       
       <navPoint id="L03280" playOrder="1221">
@@ -13558,7 +13560,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 30. 4. 1899</text>
+            <text>Felix Salten u. a. an Arthur Schnitzler, [29. oder 30]. 4. 1899</text>
             </navLabel>
          
          <content src="texts/L03289.xhtml"></content>
@@ -13840,7 +13842,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 26. 6. 1899</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [25. oder 26.] 6. 1899</text>
             </navLabel>
          
          <content src="texts/L00930.xhtml"></content>
@@ -13866,7 +13868,17 @@
          <content src="texts/L03294.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02878" playOrder="1378">
+      <navPoint id="L00932" playOrder="1378">
+         
+         <navLabel>
+            
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [2. oder 3]. 7. 1899</text>
+            </navLabel>
+         
+         <content src="texts/L00932.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L02878" playOrder="1379">
          
          <navLabel>
             
@@ -13874,16 +13886,6 @@
             </navLabel>
          
          <content src="texts/L02878.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00932" playOrder="1379">
-         
-         <navLabel>
-            
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 3. 7. 1899</text>
-            </navLabel>
-         
-         <content src="texts/L00932.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00933" playOrder="1380">
@@ -13946,7 +13948,17 @@
          <content src="texts/L00938.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L00939" playOrder="1386">
+      <navPoint id="L00940" playOrder="1386">
+         
+         <navLabel>
+            
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [12. oder 13]. 7. 1899</text>
+            </navLabel>
+         
+         <content src="texts/L00940.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L00939" playOrder="1387">
          
          <navLabel>
             
@@ -13954,16 +13966,6 @@
             </navLabel>
          
          <content src="texts/L00939.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L00940" playOrder="1387">
-         
-         <navLabel>
-            
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 13. 7. 1899</text>
-            </navLabel>
-         
-         <content src="texts/L00940.xhtml"></content>
          </navPoint>
       
       <navPoint id="L00941" playOrder="1388">
@@ -14422,7 +14424,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 10. 9. 1899</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 9. 9. 1899</text>
             </navLabel>
          
          <content src="texts/L00972.xhtml"></content>
@@ -14861,7 +14863,17 @@
          <content src="texts/L01001.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02895" playOrder="1477">
+      <navPoint id="L01002" playOrder="1477">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [27. oder 28]. 11. 1899</text>
+            </navLabel>
+         
+         <content src="texts/L01002.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L02895" playOrder="1478">
          
          <navLabel>
             
@@ -14869,16 +14881,6 @@
             </navLabel>
          
          <content src="texts/L02895.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01002" playOrder="1478">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 28. 11. 1899</text>
-            </navLabel>
-         
-         <content src="texts/L01002.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01003" playOrder="1479">
@@ -14955,7 +14957,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 19. 12. 1899</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [18. oder 19]. 12. 1899</text>
             </navLabel>
          
          <content src="texts/L01006.xhtml"></content>
@@ -14971,7 +14973,18 @@
          <content src="texts/L02900.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01007" playOrder="1488">
+      <navPoint id="L03303" playOrder="1488">
+         
+         <navLabel>
+            
+            <text>Felix Salten und Ottilie Metzl an Arthur
+               Schnitzler, [24. oder 25]. 12. 1899</text>
+            </navLabel>
+         
+         <content src="texts/L03303.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01007" playOrder="1489">
          
          <navLabel>
             
@@ -14981,22 +14994,11 @@
          <content src="texts/L01007.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03303" playOrder="1489">
-         
-         <navLabel>
-            
-            <text>Felix Salten und Ottilie Metzl an Arthur
-               Schnitzler, 2[4]. 12. 1899</text>
-            </navLabel>
-         
-         <content src="texts/L03303.xhtml"></content>
-         </navPoint>
-      
       <navPoint id="L01008" playOrder="1490">
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 25. 12. 1899</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [24. oder 25]. 12. 1899</text>
             </navLabel>
          
          <content src="texts/L01008.xhtml"></content>
@@ -15128,7 +15130,7 @@
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, [7.?] 2. 1900</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [7. oder 8.] 2. 1900</text>
             </navLabel>
          
          <content src="texts/L01011.xhtml"></content>
@@ -15258,7 +15260,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 10. 3. 1900</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [9. oder 10]. 3. 1900</text>
             </navLabel>
          
          <content src="texts/L01020.xhtml"></content>
@@ -15354,7 +15356,17 @@
          <content src="texts/L01026.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01027" playOrder="1526">
+      <navPoint id="L01030" playOrder="1526">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [3.] 4. 1900</text>
+            </navLabel>
+         
+         <content src="texts/L01030.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01027" playOrder="1527">
          
          <navLabel>
             
@@ -15364,7 +15376,7 @@
          <content src="texts/L01027.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01028" playOrder="1527">
+      <navPoint id="L01028" playOrder="1528">
          
          <navLabel>
             
@@ -15374,7 +15386,7 @@
          <content src="texts/L01028.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01029" playOrder="1528">
+      <navPoint id="L01029" playOrder="1529">
          
          <navLabel>
             
@@ -15382,16 +15394,6 @@
             </navLabel>
          
          <content src="texts/L01029.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01030" playOrder="1529">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 4. 4. 1900</text>
-            </navLabel>
-         
-         <content src="texts/L01030.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01031" playOrder="1530">
@@ -15544,7 +15546,18 @@
          <content src="texts/L01039.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01040" playOrder="1545">
+      <navPoint id="L01041" playOrder="1545">
+         
+         <navLabel>
+            
+            <text>Felix Salten, Ottilie Metzl und Arthur Schnitzler an Richard
+               Beer-Hofmann, [25. oder 26]. 5. 1900</text>
+            </navLabel>
+         
+         <content src="texts/L01041.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01040" playOrder="1546">
          
          <navLabel>
             
@@ -15552,17 +15565,6 @@
             </navLabel>
          
          <content src="texts/L01040.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01041" playOrder="1546">
-         
-         <navLabel>
-            
-            <text>Felix Salten, Ottilie Metzl und Arthur Schnitzler an Richard
-               Beer-Hofmann, 26. 5. 1900</text>
-            </navLabel>
-         
-         <content src="texts/L01041.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02916" playOrder="1547">
@@ -15575,7 +15577,17 @@
          <content src="texts/L02916.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01042" playOrder="1548">
+      <navPoint id="L01043" playOrder="1548">
+         
+         <navLabel>
+            
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [27. oder 28]. 5. 1900</text>
+            </navLabel>
+         
+         <content src="texts/L01043.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01042" playOrder="1549">
          
          <navLabel>
             
@@ -15583,16 +15595,6 @@
             </navLabel>
          
          <content src="texts/L01042.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01043" playOrder="1549">
-         
-         <navLabel>
-            
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 28. 5. 1900</text>
-            </navLabel>
-         
-         <content src="texts/L01043.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01044" playOrder="1550">
@@ -15850,7 +15852,7 @@
          <navLabel>
             
             <text>Hugo von Hofmannsthal und Richard Beer-Hofmann an Arthur Schnitzler,
-               18. 7. 1900</text>
+               [17. oder 18]. 7. 1900</text>
             </navLabel>
          
          <content src="texts/L01058.xhtml"></content>
@@ -16050,7 +16052,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 20. 8. 1900</text>
+            <text>Felix Salten an Arthur Schnitzler, [19. oder 20]. 8. 1900</text>
             </navLabel>
          
          <content src="texts/L03312.xhtml"></content>
@@ -16121,7 +16123,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 9. 9. 1900</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [8. oder 9]. 9. 1900</text>
             </navLabel>
          
          <content src="texts/L01072.xhtml"></content>
@@ -16683,7 +16685,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 26. 2. 1901</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [25. oder 26]. 2. 1901</text>
             </navLabel>
          
          <content src="texts/L01099.xhtml"></content>
@@ -16776,7 +16778,7 @@
          <navLabel>
             
             <text>Paul Goldmann, Bertha und Rudolf Christians an Arthur
-               Schnitzler, 24. 3. 1901</text>
+               Schnitzler, [23. oder 24]. 3. 1901</text>
             </navLabel>
          
          <content src="texts/L03061.xhtml"></content>
@@ -16787,7 +16789,7 @@
          <navLabel>
             
             <text>Arthur Schnitzler und Jakob Wassermann an Richard Beer-Hofmann,
-               1. 4. 1901</text>
+               [31. 3.] 1901</text>
             </navLabel>
          
          <content src="texts/L01104.xhtml"></content>
@@ -16867,7 +16869,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 18. 4. 1901</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [17. oder 18]. 4. 1901</text>
             </navLabel>
          
          <content src="texts/L01109.xhtml"></content>
@@ -17170,7 +17172,7 @@
          
          <navLabel>
             
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 14. 6. 1901</text>
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [13. oder 14]. 6. 1901</text>
             </navLabel>
          
          <content src="texts/L01128.xhtml"></content>
@@ -17442,7 +17444,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 1[7?]. 7. 1901</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [16. oder 17.]. 7. 1901</text>
             </navLabel>
          
          <content src="texts/L01148.xhtml"></content>
@@ -17794,7 +17796,7 @@
          
          <navLabel>
             
-            <text>Paul Goldmann an Arthur Schnitzler, 11. 9. [1901]</text>
+            <text>Paul Goldmann an Arthur Schnitzler, 11. 9. 1901</text>
             </navLabel>
          
          <content src="texts/L03082.xhtml"></content>
@@ -17961,7 +17963,17 @@
          <content src="texts/L01177.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01178" playOrder="1785">
+      <navPoint id="L01179" playOrder="1785">
+         
+         <navLabel>
+            
+            <text>Adalbert Seligmann an Arthur Schnitzler, 1. 10. 1901</text>
+            </navLabel>
+         
+         <content src="texts/L01179.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01178" playOrder="1786">
          
          <navLabel>
             
@@ -17970,16 +17982,6 @@
             </navLabel>
          
          <content src="texts/L01178.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01179" playOrder="1786">
-         
-         <navLabel>
-            
-            <text>Adalbert Seligmann an Arthur Schnitzler, 1. 10. 1901</text>
-            </navLabel>
-         
-         <content src="texts/L01179.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02971" playOrder="1787">
@@ -18491,7 +18493,7 @@
          
          <navLabel>
             
-            <text>Richard Dehmel an Arthur Schnitzler, 14. 2. 1902</text>
+            <text>Richard Dehmel an Arthur Schnitzler, [13. oder 14]. 2. 1902</text>
             </navLabel>
          
          <content src="texts/L01202.xhtml"></content>
@@ -18718,7 +18720,17 @@
          <content src="texts/L01213.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01214" playOrder="1860">
+      <navPoint id="L01215" playOrder="1860">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [31. 3. oder 1. 4.]. 1902</text>
+            </navLabel>
+         
+         <content src="texts/L01215.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01214" playOrder="1861">
          
          <navLabel>
             
@@ -18726,16 +18738,6 @@
             </navLabel>
          
          <content src="texts/L01214.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01215" playOrder="1861">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 1. 4. 1902</text>
-            </navLabel>
-         
-         <content src="texts/L01215.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01216" playOrder="1862">
@@ -18822,7 +18824,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 2. [5.?] 1902</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [1. oder 2.] [5.?] 1902</text>
             </navLabel>
          
          <content src="texts/L01217.xhtml"></content>
@@ -18838,7 +18840,17 @@
          <content src="texts/L03206.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03207" playOrder="1872">
+      <navPoint id="L01218" playOrder="1872">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [4. oder 5]. 5. 1902</text>
+            </navLabel>
+         
+         <content src="texts/L01218.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03207" playOrder="1873">
          
          <navLabel>
             
@@ -18848,7 +18860,7 @@
          <content src="texts/L03207.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03208" playOrder="1873">
+      <navPoint id="L03208" playOrder="1874">
          
          <navLabel>
             
@@ -18858,7 +18870,7 @@
          <content src="texts/L03208.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03329" playOrder="1874">
+      <navPoint id="L03329" playOrder="1875">
          
          <navLabel>
             
@@ -18868,7 +18880,7 @@
          <content src="texts/L03329.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01219" playOrder="1875">
+      <navPoint id="L01219" playOrder="1876">
          
          <navLabel>
             
@@ -18878,7 +18890,7 @@
          <content src="texts/L01219.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01220" playOrder="1876">
+      <navPoint id="L01220" playOrder="1877">
          
          <navLabel>
             
@@ -18888,7 +18900,7 @@
          <content src="texts/L01220.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03209" playOrder="1877">
+      <navPoint id="L03209" playOrder="1878">
          
          <navLabel>
             
@@ -18898,7 +18910,7 @@
          <content src="texts/L03209.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01221" playOrder="1878">
+      <navPoint id="L01221" playOrder="1879">
          
          <navLabel>
             
@@ -18908,7 +18920,7 @@
          <content src="texts/L01221.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03357" playOrder="1879">
+      <navPoint id="L03357" playOrder="1880">
          
          <navLabel>
             
@@ -18918,7 +18930,7 @@
          <content src="texts/L03357.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03330" playOrder="1880">
+      <navPoint id="L03330" playOrder="1881">
          
          <navLabel>
             
@@ -18928,7 +18940,7 @@
          <content src="texts/L03330.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03331" playOrder="1881">
+      <navPoint id="L03331" playOrder="1882">
          
          <navLabel>
             
@@ -18938,7 +18950,7 @@
          <content src="texts/L03331.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03100" playOrder="1882">
+      <navPoint id="L03100" playOrder="1883">
          
          <navLabel>
             
@@ -18948,7 +18960,7 @@
          <content src="texts/L03100.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02974" playOrder="1883">
+      <navPoint id="L02974" playOrder="1884">
          
          <navLabel>
             
@@ -18958,7 +18970,7 @@
          <content src="texts/L02974.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03210" playOrder="1884">
+      <navPoint id="L03210" playOrder="1885">
          
          <navLabel>
             
@@ -18968,7 +18980,7 @@
          <content src="texts/L03210.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03332" playOrder="1885">
+      <navPoint id="L03332" playOrder="1886">
          
          <navLabel>
             
@@ -18978,7 +18990,7 @@
          <content src="texts/L03332.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01222" playOrder="1886">
+      <navPoint id="L01222" playOrder="1887">
          
          <navLabel>
             
@@ -18988,17 +19000,17 @@
          <content src="texts/L01222.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01223" playOrder="1887">
+      <navPoint id="L01223" playOrder="1888">
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 13. 6. 1902</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, [12. oder 13]. 6. 1902</text>
             </navLabel>
          
          <content src="texts/L01223.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02975" playOrder="1888">
+      <navPoint id="L02975" playOrder="1889">
          
          <navLabel>
             
@@ -19008,7 +19020,7 @@
          <content src="texts/L02975.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01193" playOrder="1889">
+      <navPoint id="L01193" playOrder="1890">
          
          <navLabel>
             
@@ -19018,7 +19030,7 @@
          <content src="texts/L01193.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03211" playOrder="1890">
+      <navPoint id="L03211" playOrder="1891">
          
          <navLabel>
             
@@ -19028,7 +19040,7 @@
          <content src="texts/L03211.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03531" playOrder="1891">
+      <navPoint id="L03531" playOrder="1892">
          
          <navLabel>
             
@@ -19038,7 +19050,7 @@
          <content src="texts/L03531.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03212" playOrder="1892">
+      <navPoint id="L03212" playOrder="1893">
          
          <navLabel>
             
@@ -19048,17 +19060,17 @@
          <content src="texts/L03212.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01224" playOrder="1893">
+      <navPoint id="L01224" playOrder="1894">
          
          <navLabel>
             
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 25. 6. 1902</text>
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [24. oder 25]. 6. 1902</text>
             </navLabel>
          
          <content src="texts/L01224.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01225" playOrder="1894">
+      <navPoint id="L01225" playOrder="1895">
          
          <navLabel>
             
@@ -19068,7 +19080,7 @@
          <content src="texts/L01225.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02976" playOrder="1895">
+      <navPoint id="L02976" playOrder="1896">
          
          <navLabel>
             
@@ -19078,7 +19090,7 @@
          <content src="texts/L02976.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01226" playOrder="1896">
+      <navPoint id="L01226" playOrder="1897">
          
          <navLabel>
             
@@ -19089,7 +19101,7 @@
          <content src="texts/L01226.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02977" playOrder="1897">
+      <navPoint id="L02977" playOrder="1898">
          
          <navLabel>
             
@@ -19100,7 +19112,7 @@
          <content src="texts/L02977.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01227" playOrder="1898">
+      <navPoint id="L01227" playOrder="1899">
          
          <navLabel>
             
@@ -19111,7 +19123,7 @@
          <content src="texts/L01227.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01228" playOrder="1899">
+      <navPoint id="L01228" playOrder="1900">
          
          <navLabel>
             
@@ -19122,7 +19134,7 @@
          <content src="texts/L01228.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01229" playOrder="1900">
+      <navPoint id="L01229" playOrder="1901">
          
          <navLabel>
             
@@ -19132,7 +19144,7 @@
          <content src="texts/L01229.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03532" playOrder="1901">
+      <navPoint id="L03532" playOrder="1902">
          
          <navLabel>
             
@@ -19142,7 +19154,7 @@
          <content src="texts/L03532.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01230" playOrder="1902">
+      <navPoint id="L01230" playOrder="1903">
          
          <navLabel>
             
@@ -19152,7 +19164,7 @@
          <content src="texts/L01230.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01231" playOrder="1903">
+      <navPoint id="L01231" playOrder="1904">
          
          <navLabel>
             
@@ -19162,7 +19174,7 @@
          <content src="texts/L01231.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03213" playOrder="1904">
+      <navPoint id="L03213" playOrder="1905">
          
          <navLabel>
             
@@ -19172,7 +19184,7 @@
          <content src="texts/L03213.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01232" playOrder="1905">
+      <navPoint id="L01232" playOrder="1906">
          
          <navLabel>
             
@@ -19182,7 +19194,7 @@
          <content src="texts/L01232.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01233" playOrder="1906">
+      <navPoint id="L01233" playOrder="1907">
          
          <navLabel>
             
@@ -19192,7 +19204,7 @@
          <content src="texts/L01233.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03214" playOrder="1907">
+      <navPoint id="L03214" playOrder="1908">
          
          <navLabel>
             
@@ -19202,7 +19214,7 @@
          <content src="texts/L03214.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03215" playOrder="1908">
+      <navPoint id="L03215" playOrder="1909">
          
          <navLabel>
             
@@ -19212,7 +19224,7 @@
          <content src="texts/L03215.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03216" playOrder="1909">
+      <navPoint id="L03216" playOrder="1910">
          
          <navLabel>
             
@@ -19222,7 +19234,7 @@
          <content src="texts/L03216.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01234" playOrder="1910">
+      <navPoint id="L01234" playOrder="1911">
          
          <navLabel>
             
@@ -19232,7 +19244,7 @@
          <content src="texts/L01234.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03217" playOrder="1911">
+      <navPoint id="L03217" playOrder="1912">
          
          <navLabel>
             
@@ -19242,17 +19254,17 @@
          <content src="texts/L03217.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03218" playOrder="1912">
+      <navPoint id="L03218" playOrder="1913">
          
          <navLabel>
             
-            <text>Paul Goldmann an Arthur Schnitzler, 9. 8. 1902</text>
+            <text>Paul Goldmann an Arthur Schnitzler, [8. oder 9]. 8. 1902</text>
             </navLabel>
          
          <content src="texts/L03218.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02636" playOrder="1913">
+      <navPoint id="L02636" playOrder="1914">
          
          <navLabel>
             
@@ -19262,7 +19274,7 @@
          <content src="texts/L02636.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03219" playOrder="1914">
+      <navPoint id="L03219" playOrder="1915">
          
          <navLabel>
             
@@ -19272,7 +19284,7 @@
          <content src="texts/L03219.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03523" playOrder="1915">
+      <navPoint id="L03523" playOrder="1916">
          
          <navLabel>
             
@@ -19282,7 +19294,7 @@
          <content src="texts/L03523.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03220" playOrder="1916">
+      <navPoint id="L03220" playOrder="1917">
          
          <navLabel>
             
@@ -19292,7 +19304,7 @@
          <content src="texts/L03220.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03221" playOrder="1917">
+      <navPoint id="L03221" playOrder="1918">
          
          <navLabel>
             
@@ -19302,7 +19314,7 @@
          <content src="texts/L03221.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03222" playOrder="1918">
+      <navPoint id="L03222" playOrder="1919">
          
          <navLabel>
             
@@ -19312,7 +19324,7 @@
          <content src="texts/L03222.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03333" playOrder="1919">
+      <navPoint id="L03333" playOrder="1920">
          
          <navLabel>
             
@@ -19322,7 +19334,7 @@
          <content src="texts/L03333.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03334" playOrder="1920">
+      <navPoint id="L03334" playOrder="1921">
          
          <navLabel>
             
@@ -19332,7 +19344,7 @@
          <content src="texts/L03334.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03224" playOrder="1921">
+      <navPoint id="L03224" playOrder="1922">
          
          <navLabel>
             
@@ -19342,7 +19354,7 @@
          <content src="texts/L03224.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03534" playOrder="1922">
+      <navPoint id="L03534" playOrder="1923">
          
          <navLabel>
             
@@ -19352,7 +19364,7 @@
          <content src="texts/L03534.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02978" playOrder="1923">
+      <navPoint id="L02978" playOrder="1924">
          
          <navLabel>
             
@@ -19362,7 +19374,7 @@
          <content src="texts/L02978.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01235" playOrder="1924">
+      <navPoint id="L01235" playOrder="1925">
          
          <navLabel>
             
@@ -19372,7 +19384,7 @@
          <content src="texts/L01235.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01236" playOrder="1925">
+      <navPoint id="L01236" playOrder="1926">
          
          <navLabel>
             
@@ -19382,7 +19394,7 @@
          <content src="texts/L01236.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03223" playOrder="1926">
+      <navPoint id="L03223" playOrder="1927">
          
          <navLabel>
             
@@ -19392,7 +19404,7 @@
          <content src="texts/L03223.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01237" playOrder="1927">
+      <navPoint id="L01237" playOrder="1928">
          
          <navLabel>
             
@@ -19402,7 +19414,7 @@
          <content src="texts/L01237.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03225" playOrder="1928">
+      <navPoint id="L03225" playOrder="1929">
          
          <navLabel>
             
@@ -19412,7 +19424,7 @@
          <content src="texts/L03225.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01238" playOrder="1929">
+      <navPoint id="L01238" playOrder="1930">
          
          <navLabel>
             
@@ -19422,7 +19434,7 @@
          <content src="texts/L01238.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01239" playOrder="1930">
+      <navPoint id="L01239" playOrder="1931">
          
          <navLabel>
             
@@ -19432,7 +19444,7 @@
          <content src="texts/L01239.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01240" playOrder="1931">
+      <navPoint id="L01240" playOrder="1932">
          
          <navLabel>
             
@@ -19442,7 +19454,7 @@
          <content src="texts/L01240.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03226" playOrder="1932">
+      <navPoint id="L03226" playOrder="1933">
          
          <navLabel>
             
@@ -19452,7 +19464,7 @@
          <content src="texts/L03226.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03227" playOrder="1933">
+      <navPoint id="L03227" playOrder="1934">
          
          <navLabel>
             
@@ -19462,7 +19474,7 @@
          <content src="texts/L03227.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01241" playOrder="1934">
+      <navPoint id="L01241" playOrder="1935">
          
          <navLabel>
             
@@ -19472,7 +19484,7 @@
          <content src="texts/L01241.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01242" playOrder="1935">
+      <navPoint id="L01242" playOrder="1936">
          
          <navLabel>
             
@@ -19482,7 +19494,7 @@
          <content src="texts/L01242.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03335" playOrder="1936">
+      <navPoint id="L03335" playOrder="1937">
          
          <navLabel>
             
@@ -19492,7 +19504,7 @@
          <content src="texts/L03335.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02979" playOrder="1937">
+      <navPoint id="L02979" playOrder="1938">
          
          <navLabel>
             
@@ -19502,7 +19514,7 @@
          <content src="texts/L02979.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01243" playOrder="1938">
+      <navPoint id="L01243" playOrder="1939">
          
          <navLabel>
             
@@ -19512,7 +19524,7 @@
          <content src="texts/L01243.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01244" playOrder="1939">
+      <navPoint id="L01244" playOrder="1940">
          
          <navLabel>
             
@@ -19522,7 +19534,7 @@
          <content src="texts/L01244.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03336" playOrder="1940">
+      <navPoint id="L03336" playOrder="1941">
          
          <navLabel>
             
@@ -19532,7 +19544,7 @@
          <content src="texts/L03336.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01245" playOrder="1941">
+      <navPoint id="L01245" playOrder="1942">
          
          <navLabel>
             
@@ -19542,7 +19554,7 @@
          <content src="texts/L01245.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03228" playOrder="1942">
+      <navPoint id="L03228" playOrder="1943">
          
          <navLabel>
             
@@ -19552,7 +19564,7 @@
          <content src="texts/L03228.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01246" playOrder="1943">
+      <navPoint id="L01246" playOrder="1944">
          
          <navLabel>
             
@@ -19562,7 +19574,7 @@
          <content src="texts/L01246.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01247" playOrder="1944">
+      <navPoint id="L01247" playOrder="1945">
          
          <navLabel>
             
@@ -19572,7 +19584,7 @@
          <content src="texts/L01247.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03229" playOrder="1945">
+      <navPoint id="L03229" playOrder="1946">
          
          <navLabel>
             
@@ -19582,7 +19594,7 @@
          <content src="texts/L03229.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01248" playOrder="1946">
+      <navPoint id="L01248" playOrder="1947">
          
          <navLabel>
             
@@ -19592,7 +19604,7 @@
          <content src="texts/L01248.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01249" playOrder="1947">
+      <navPoint id="L01249" playOrder="1948">
          
          <navLabel>
             
@@ -19602,7 +19614,7 @@
          <content src="texts/L01249.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01250" playOrder="1948">
+      <navPoint id="L01250" playOrder="1949">
          
          <navLabel>
             
@@ -19612,7 +19624,7 @@
          <content src="texts/L01250.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01251" playOrder="1949">
+      <navPoint id="L01251" playOrder="1950">
          
          <navLabel>
             
@@ -19622,7 +19634,7 @@
          <content src="texts/L01251.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03230" playOrder="1950">
+      <navPoint id="L03230" playOrder="1951">
          
          <navLabel>
             
@@ -19632,7 +19644,7 @@
          <content src="texts/L03230.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01252" playOrder="1951">
+      <navPoint id="L01252" playOrder="1952">
          
          <navLabel>
             
@@ -19642,7 +19654,7 @@
          <content src="texts/L01252.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01253" playOrder="1952">
+      <navPoint id="L01253" playOrder="1953">
          
          <navLabel>
             
@@ -19652,7 +19664,7 @@
          <content src="texts/L01253.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01254" playOrder="1953">
+      <navPoint id="L01254" playOrder="1954">
          
          <navLabel>
             
@@ -19662,7 +19674,7 @@
          <content src="texts/L01254.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03337" playOrder="1954">
+      <navPoint id="L03337" playOrder="1955">
          
          <navLabel>
             
@@ -19672,7 +19684,7 @@
          <content src="texts/L03337.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01256" playOrder="1955">
+      <navPoint id="L01256" playOrder="1956">
          
          <navLabel>
             
@@ -19682,7 +19694,7 @@
          <content src="texts/L01256.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01257" playOrder="1956">
+      <navPoint id="L01257" playOrder="1957">
          
          <navLabel>
             
@@ -19692,17 +19704,17 @@
          <content src="texts/L01257.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01258" playOrder="1957">
+      <navPoint id="L01258" playOrder="1958">
          
          <navLabel>
             
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 19. 12. 1902</text>
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [18. oder 19]. 12. 1902</text>
             </navLabel>
          
          <content src="texts/L01258.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01259" playOrder="1958">
+      <navPoint id="L01259" playOrder="1959">
          
          <navLabel>
             
@@ -19712,7 +19724,7 @@
          <content src="texts/L01259.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01260" playOrder="1959">
+      <navPoint id="L01260" playOrder="1960">
          
          <navLabel>
             
@@ -19722,17 +19734,17 @@
          <content src="texts/L01260.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01261" playOrder="1960">
+      <navPoint id="L01261" playOrder="1961">
          
          <navLabel>
             
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 27. 12. 1902</text>
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [26. oder 27]. 12. 1902</text>
             </navLabel>
          
          <content src="texts/L01261.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03231" playOrder="1961">
+      <navPoint id="L03231" playOrder="1962">
          
          <navLabel>
             
@@ -19742,7 +19754,7 @@
          <content src="texts/L03231.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03338" playOrder="1962">
+      <navPoint id="L03338" playOrder="1963">
          
          <navLabel>
             
@@ -19752,7 +19764,7 @@
          <content src="texts/L03338.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03360" playOrder="1963">
+      <navPoint id="L03360" playOrder="1964">
          
          <navLabel>
             
@@ -19762,7 +19774,7 @@
          <content src="texts/L03360.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01262" playOrder="1964">
+      <navPoint id="L01262" playOrder="1965">
          
          <navLabel>
             
@@ -19772,7 +19784,7 @@
          <content src="texts/L01262.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01263" playOrder="1965">
+      <navPoint id="L01263" playOrder="1966">
          
          <navLabel>
             
@@ -19782,7 +19794,7 @@
          <content src="texts/L01263.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01264" playOrder="1966">
+      <navPoint id="L01264" playOrder="1967">
          
          <navLabel>
             
@@ -19792,7 +19804,7 @@
          <content src="texts/L01264.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01265" playOrder="1967">
+      <navPoint id="L01265" playOrder="1968">
          
          <navLabel>
             
@@ -19802,7 +19814,7 @@
          <content src="texts/L01265.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01266" playOrder="1968">
+      <navPoint id="L01266" playOrder="1969">
          
          <navLabel>
             
@@ -19813,7 +19825,7 @@
          <content src="texts/L01266.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01267" playOrder="1969">
+      <navPoint id="L01267" playOrder="1970">
          
          <navLabel>
             
@@ -19823,7 +19835,7 @@
          <content src="texts/L01267.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03529" playOrder="1970">
+      <navPoint id="L03529" playOrder="1971">
          
          <navLabel>
             
@@ -19833,7 +19845,7 @@
          <content src="texts/L03529.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01268" playOrder="1971">
+      <navPoint id="L01268" playOrder="1972">
          
          <navLabel>
             
@@ -19843,7 +19855,7 @@
          <content src="texts/L01268.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03361" playOrder="1972">
+      <navPoint id="L03361" playOrder="1973">
          
          <navLabel>
             
@@ -19853,7 +19865,7 @@
          <content src="texts/L03361.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03362" playOrder="1973">
+      <navPoint id="L03362" playOrder="1974">
          
          <navLabel>
             
@@ -19863,7 +19875,7 @@
          <content src="texts/L03362.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02657" playOrder="1974">
+      <navPoint id="L02657" playOrder="1975">
          
          <navLabel>
             
@@ -19873,7 +19885,7 @@
          <content src="texts/L02657.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01269" playOrder="1975">
+      <navPoint id="L01269" playOrder="1976">
          
          <navLabel>
             
@@ -19884,7 +19896,7 @@
          <content src="texts/L01269.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03363" playOrder="1976">
+      <navPoint id="L03363" playOrder="1977">
          
          <navLabel>
             
@@ -19894,7 +19906,7 @@
          <content src="texts/L03363.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01270" playOrder="1977">
+      <navPoint id="L01270" playOrder="1978">
          
          <navLabel>
             
@@ -19904,7 +19916,7 @@
          <content src="texts/L01270.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01271" playOrder="1978">
+      <navPoint id="L01271" playOrder="1979">
          
          <navLabel>
             
@@ -19914,7 +19926,7 @@
          <content src="texts/L01271.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03364" playOrder="1979">
+      <navPoint id="L03364" playOrder="1980">
          
          <navLabel>
             
@@ -19924,7 +19936,7 @@
          <content src="texts/L03364.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01272" playOrder="1980">
+      <navPoint id="L01272" playOrder="1981">
          
          <navLabel>
             
@@ -19934,7 +19946,7 @@
          <content src="texts/L01272.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01273" playOrder="1981">
+      <navPoint id="L01273" playOrder="1982">
          
          <navLabel>
             
@@ -19944,7 +19956,7 @@
          <content src="texts/L01273.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03365" playOrder="1982">
+      <navPoint id="L03365" playOrder="1983">
          
          <navLabel>
             
@@ -19954,7 +19966,7 @@
          <content src="texts/L03365.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03367" playOrder="1983">
+      <navPoint id="L03367" playOrder="1984">
          
          <navLabel>
             
@@ -19964,7 +19976,7 @@
          <content src="texts/L03367.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01274" playOrder="1984">
+      <navPoint id="L01274" playOrder="1985">
          
          <navLabel>
             
@@ -19974,7 +19986,7 @@
          <content src="texts/L01274.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03339" playOrder="1985">
+      <navPoint id="L03339" playOrder="1986">
          
          <navLabel>
             
@@ -19984,7 +19996,7 @@
          <content src="texts/L03339.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02980" playOrder="1986">
+      <navPoint id="L02980" playOrder="1987">
          
          <navLabel>
             
@@ -19994,7 +20006,7 @@
          <content src="texts/L02980.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02981" playOrder="1987">
+      <navPoint id="L02981" playOrder="1988">
          
          <navLabel>
             
@@ -20004,7 +20016,7 @@
          <content src="texts/L02981.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03366" playOrder="1988">
+      <navPoint id="L03366" playOrder="1989">
          
          <navLabel>
             
@@ -20014,7 +20026,7 @@
          <content src="texts/L03366.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01275" playOrder="1989">
+      <navPoint id="L01275" playOrder="1990">
          
          <navLabel>
             
@@ -20024,7 +20036,7 @@
          <content src="texts/L01275.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03368" playOrder="1990">
+      <navPoint id="L03368" playOrder="1991">
          
          <navLabel>
             
@@ -20034,7 +20046,7 @@
          <content src="texts/L03368.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01276" playOrder="1991">
+      <navPoint id="L01276" playOrder="1992">
          
          <navLabel>
             
@@ -20044,7 +20056,7 @@
          <content src="texts/L01276.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01277" playOrder="1992">
+      <navPoint id="L01277" playOrder="1993">
          
          <navLabel>
             
@@ -20054,7 +20066,7 @@
          <content src="texts/L01277.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03369" playOrder="1993">
+      <navPoint id="L03369" playOrder="1994">
          
          <navLabel>
             
@@ -20064,7 +20076,7 @@
          <content src="texts/L03369.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03340" playOrder="1994">
+      <navPoint id="L03340" playOrder="1995">
          
          <navLabel>
             
@@ -20074,7 +20086,7 @@
          <content src="texts/L03340.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01278" playOrder="1995">
+      <navPoint id="L01278" playOrder="1996">
          
          <navLabel>
             
@@ -20084,17 +20096,17 @@
          <content src="texts/L01278.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01279" playOrder="1996">
+      <navPoint id="L01279" playOrder="1997">
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 26. 3.  1903</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [25. oder 26]. 3. 1903</text>
             </navLabel>
          
          <content src="texts/L01279.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01280" playOrder="1997">
+      <navPoint id="L01280" playOrder="1998">
          
          <navLabel>
             
@@ -20104,7 +20116,7 @@
          <content src="texts/L01280.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03370" playOrder="1998">
+      <navPoint id="L03370" playOrder="1999">
          
          <navLabel>
             
@@ -20114,7 +20126,7 @@
          <content src="texts/L03370.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01281" playOrder="1999">
+      <navPoint id="L01281" playOrder="2000">
          
          <navLabel>
             
@@ -20124,7 +20136,7 @@
          <content src="texts/L01281.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01282" playOrder="2000">
+      <navPoint id="L01282" playOrder="2001">
          
          <navLabel>
             
@@ -20134,7 +20146,7 @@
          <content src="texts/L01282.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01283" playOrder="2001">
+      <navPoint id="L01283" playOrder="2002">
          
          <navLabel>
             
@@ -20144,7 +20156,7 @@
          <content src="texts/L01283.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03371" playOrder="2002">
+      <navPoint id="L03371" playOrder="2003">
          
          <navLabel>
             
@@ -20154,7 +20166,7 @@
          <content src="texts/L03371.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01284" playOrder="2003">
+      <navPoint id="L01284" playOrder="2004">
          
          <navLabel>
             
@@ -20165,7 +20177,7 @@
          <content src="texts/L01284.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01285" playOrder="2004">
+      <navPoint id="L01285" playOrder="2005">
          
          <navLabel>
             
@@ -20176,7 +20188,7 @@
          <content src="texts/L01285.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01286" playOrder="2005">
+      <navPoint id="L01286" playOrder="2006">
          
          <navLabel>
             
@@ -20186,7 +20198,7 @@
          <content src="texts/L01286.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01287" playOrder="2006">
+      <navPoint id="L01287" playOrder="2007">
          
          <navLabel>
             
@@ -20194,16 +20206,6 @@
             </navLabel>
          
          <content src="texts/L01287.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01218" playOrder="2007">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, [5.?] 5. 1902</text>
-            </navLabel>
-         
-         <content src="texts/L01218.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01288" playOrder="2008">
@@ -20837,7 +20839,7 @@
          
          <navLabel>
             
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 7. 10. 1903</text>
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [6. oder 7]. 10. 1903</text>
             </navLabel>
          
          <content src="texts/L01323.xhtml"></content>
@@ -21076,7 +21078,17 @@
          <content src="texts/L03353.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01338" playOrder="2094">
+      <navPoint id="L01339" playOrder="2094">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Hermann Bahr, [9. oder 10.] 11. [1903]</text>
+            </navLabel>
+         
+         <content src="texts/L01339.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01338" playOrder="2095">
          
          <navLabel>
             
@@ -21084,16 +21096,6 @@
             </navLabel>
          
          <content src="texts/L01338.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01339" playOrder="2095">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Hermann Bahr, 10. 11. [1903]</text>
-            </navLabel>
-         
-         <content src="texts/L01339.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02989" playOrder="2096">
@@ -21362,7 +21364,7 @@
          <navLabel>
             
             <text>Hermann Bahr und Siegfried Trebitsch an Arthur Schnitzler,
-               2[8?]. 12. 1903</text>
+               28. 12. 1903</text>
             </navLabel>
          
          <content src="texts/L01354.xhtml"></content>
@@ -21453,7 +21455,7 @@
          
          <navLabel>
             
-            <text>Paul Goldmann an Arthur Schnitzler, 18. 1. 1904</text>
+            <text>Paul Goldmann an Arthur Schnitzler, 16. 1. 1904</text>
             </navLabel>
          
          <content src="texts/L03439.xhtml"></content>
@@ -21655,7 +21657,7 @@
          
          <navLabel>
             
-            <text>Hermann Bahr an Arthur Schnitzler, [5.] 3. 1904</text>
+            <text>Hermann Bahr an Arthur Schnitzler, [4. oder 5]. 3. 1904</text>
             </navLabel>
          
          <content src="texts/L01377.xhtml"></content>
@@ -21685,7 +21687,7 @@
          
          <navLabel>
             
-            <text>Hermann Bahr an Arthur Schnitzler, 9. 3. 1904</text>
+            <text>Hermann Bahr an Arthur Schnitzler, [8. oder 9]. 3. 1904</text>
             </navLabel>
          
          <content src="texts/L01379.xhtml"></content>
@@ -21706,7 +21708,7 @@
          <navLabel>
             
             <text>Friedrich und Lili Waerndorfer und Hermann Bahr an Arthur Schnitzler,
-               12. 3. 1904</text>
+               [11. oder 12]. 3. 1904</text>
             </navLabel>
          
          <content src="texts/L01381.xhtml"></content>
@@ -21732,7 +21734,17 @@
          <content src="texts/L03440.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01383" playOrder="2159">
+      <navPoint id="L01385" playOrder="2159">
+         
+         <navLabel>
+            
+            <text>Hermann Bahr an Arthur Schnitzler, [15. oder 16]. 3. 1904</text>
+            </navLabel>
+         
+         <content src="texts/L01385.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01383" playOrder="2160">
          
          <navLabel>
             
@@ -21743,7 +21755,7 @@
          <content src="texts/L01383.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01384" playOrder="2160">
+      <navPoint id="L01384" playOrder="2161">
          
          <navLabel>
             
@@ -21751,16 +21763,6 @@
             </navLabel>
          
          <content src="texts/L01384.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01385" playOrder="2161">
-         
-         <navLabel>
-            
-            <text>Hermann Bahr an Arthur Schnitzler, 16. 3. 1904</text>
-            </navLabel>
-         
-         <content src="texts/L01385.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01386" playOrder="2162">
@@ -21998,8 +22000,7 @@
          
          <navLabel>
             
-            <text>Arthur und Olga Schnitzler an Hugo von Hofmannsthal,
-               22. 5. 1904</text>
+            <text>Arthur und Olga Schnitzler an Hugo von Hofmannsthal, 22. 5. 1904</text>
             </navLabel>
          
          <content src="texts/L01403.xhtml"></content>
@@ -22189,7 +22190,7 @@
          
          <navLabel>
             
-            <text>Hugo von Hofmannsthal an Arthur Schnitzler, 10. 7. 1904</text>
+            <text>Hugo von Hofmannsthal an Arthur Schnitzler, [9. oder 10]. 7. 1904</text>
             </navLabel>
          
          <content src="texts/L01416.xhtml"></content>
@@ -22356,7 +22357,17 @@
          <content src="texts/L03451.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01427" playOrder="2221">
+      <navPoint id="L01428" playOrder="2221">
+         
+         <navLabel>
+            
+            <text>Richard Beer-Hofmann an Arthur Schnitzler, [16. oder 17]. 8. 1904</text>
+            </navLabel>
+         
+         <content src="texts/L01428.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01427" playOrder="2222">
          
          <navLabel>
             
@@ -22364,16 +22375,6 @@
             </navLabel>
          
          <content src="texts/L01427.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01428" playOrder="2222">
-         
-         <navLabel>
-            
-            <text>Richard Beer-Hofmann an Arthur Schnitzler, 17. 8. 1904</text>
-            </navLabel>
-         
-         <content src="texts/L01428.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01429" playOrder="2223">
@@ -22526,7 +22527,18 @@
          <content src="texts/L01439.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01440" playOrder="2238">
+      <navPoint id="L01441" playOrder="2238">
+         
+         <navLabel>
+            
+            <text>Hugo und Gerty von Hofmannsthal an Arthur Schnitzler,
+               [8. oder 9]. 9. 1904</text>
+            </navLabel>
+         
+         <content src="texts/L01441.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01440" playOrder="2239">
          
          <navLabel>
             
@@ -22534,17 +22546,6 @@
             </navLabel>
          
          <content src="texts/L01440.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L01441" playOrder="2239">
-         
-         <navLabel>
-            
-            <text>Hugo und Gerty von Hofmannsthal an Arthur Schnitzler,
-               [9.?] 9. 1904</text>
-            </navLabel>
-         
-         <content src="texts/L01441.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01442" playOrder="2240">
@@ -24728,7 +24729,7 @@
          <navLabel>
             
             <text>Felix Salten, Paul Lindau und Marie Barthel an Arthur
-               Schnitzler, 9. 5. 1906</text>
+               Schnitzler, [8. oder 9]. 5. 1906</text>
             </navLabel>
          
          <content src="texts/L03423.xhtml"></content>
@@ -24829,7 +24830,7 @@
          
          <navLabel>
             
-            <text>Felix Salten u. a. an Arthur Schnitzler, 4. 6. 1906</text>
+            <text>Felix Salten u. a. an Arthur Schnitzler, [3. oder 4]. 6. 1906</text>
             </navLabel>
          
          <content src="texts/L03426.xhtml"></content>
@@ -24849,7 +24850,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 9. 6. 1906</text>
+            <text>Felix Salten an Arthur Schnitzler, [8. oder 9]. 6. 1906</text>
             </navLabel>
          
          <content src="texts/L03424.xhtml"></content>
@@ -25050,7 +25051,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Richard Beer-Hofmann, 17. 7. 1906</text>
+            <text>Arthur Schnitzler an Richard Beer-Hofmann, 1[7?]. 7. 1906</text>
             </navLabel>
          
          <content src="texts/L01613.xhtml"></content>
@@ -25555,7 +25556,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 2[1]. 1. 1907</text>
+            <text>Felix Salten an Arthur Schnitzler, [21. oder 22]. 1. 1907</text>
             </navLabel>
          
          <content src="texts/L03437.xhtml"></content>
@@ -26149,7 +26150,17 @@
          <content src="texts/L01699.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03510" playOrder="2596">
+      <navPoint id="L03256" playOrder="2596">
+         
+         <navLabel>
+            
+            <text>Paul Goldmann an Arthur Schnitzler, [15. oder 16]. 8. 1907</text>
+            </navLabel>
+         
+         <content src="texts/L03256.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03510" playOrder="2597">
          
          <navLabel>
             
@@ -26157,16 +26168,6 @@
             </navLabel>
          
          <content src="texts/L03510.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L03256" playOrder="2597">
-         
-         <navLabel>
-            
-            <text>Paul Goldmann an Arthur Schnitzler, 16. 8. 1907</text>
-            </navLabel>
-         
-         <content src="texts/L03256.xhtml"></content>
          </navPoint>
       
       <navPoint id="L03257" playOrder="2598">
@@ -26214,7 +26215,7 @@
          <navLabel>
             
             <text>Paul Goldmann, Markus Hajek, Gisela Hajek und Margot Vallo an Arthur
-               Schnitzler, [27. 8. 1907?]</text>
+               Schnitzler, [27. oder 28]. 8. 1907</text>
             </navLabel>
          
          <content src="texts/L03459.xhtml"></content>
@@ -26517,7 +26518,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 22. 10. 1907</text>
+            <text>Felix Salten an Arthur Schnitzler, [21. oder 22]. 10. 1907</text>
             </navLabel>
          
          <content src="texts/L03514.xhtml"></content>
@@ -26724,7 +26725,18 @@
          <content src="texts/L01742.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01743" playOrder="2653">
+      <navPoint id="L02578" playOrder="2653">
+         
+         <navLabel>
+            
+            <text>Felix Salten, Jakob Wassermann, Otto Brahm, Ludwig Brahm an Arthur
+               Schnitzler, [20. oder 21]. 12. [1907?]</text>
+            </navLabel>
+         
+         <content src="texts/L02578.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01743" playOrder="2654">
          
          <navLabel>
             
@@ -26732,17 +26744,6 @@
             </navLabel>
          
          <content src="texts/L01743.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L02578" playOrder="2654">
-         
-         <navLabel>
-            
-            <text>Felix Salten, Jakob Wassermann, Otto Brahm, Ludwig Brahm an Arthur
-               Schnitzler, 21. 12. [1907?]</text>
-            </navLabel>
-         
-         <content src="texts/L02578.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01744" playOrder="2655">
@@ -27000,7 +27001,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 8. 2. 1908</text>
+            <text>Felix Salten an Arthur Schnitzler, [7. oder 8]. 2. 1908</text>
             </navLabel>
          
          <content src="texts/L03492.xhtml"></content>
@@ -28236,7 +28237,17 @@
          <content src="texts/L01846.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L01847" playOrder="2803">
+      <navPoint id="L03499" playOrder="2803">
+         
+         <navLabel>
+            
+            <text>Felix und Ottilie Salten an Arthur Schnitzler, [20.?] 6. 1909</text>
+            </navLabel>
+         
+         <content src="texts/L03499.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L01847" playOrder="2804">
          
          <navLabel>
             
@@ -28245,16 +28256,6 @@
             </navLabel>
          
          <content src="texts/L01847.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L03499" playOrder="2804">
-         
-         <navLabel>
-            
-            <text>Felix und Ottilie Salten an Arthur Schnitzler, [20.?] 6. 1909</text>
-            </navLabel>
-         
-         <content src="texts/L03499.xhtml"></content>
          </navPoint>
       
       <navPoint id="L01848" playOrder="2805">
@@ -29109,7 +29110,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 29. 1. 1910</text>
+            <text>Felix Salten an Arthur Schnitzler, 2[9?]. 1. 1910</text>
             </navLabel>
          
          <content src="texts/L03544.xhtml"></content>
@@ -29219,7 +29220,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 3. 4. 1910</text>
+            <text>Felix Salten an Arthur Schnitzler, [2. oder 3]. 4. 1910</text>
             </navLabel>
          
          <content src="texts/L03547.xhtml"></content>
@@ -30451,7 +30452,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 21. 2. 1911</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [20. oder 21]. 2. 1911</text>
             </navLabel>
          
          <content src="texts/L03636.xhtml"></content>
@@ -30512,7 +30513,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, [4.] 4. 1911</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [3. oder 4]. 4. 1911</text>
             </navLabel>
          
          <content src="texts/L03631.xhtml"></content>
@@ -30643,7 +30644,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 6. 7. 1911</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [5. oder 6]. 7. 1911</text>
             </navLabel>
          
          <content src="texts/L03632.xhtml"></content>
@@ -30653,7 +30654,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Stefan Zweig, 8. 7. 1911</text>
+            <text>Arthur Schnitzler an Stefan Zweig, [7. oder 8]. 7. 1911</text>
             </navLabel>
          
          <content src="texts/L03792.xhtml"></content>
@@ -30683,7 +30684,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 29. 8. 1911</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [28. oder 29]. 8. 1911</text>
             </navLabel>
          
          <content src="texts/L03633.xhtml"></content>
@@ -31018,7 +31019,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 19. 11. 1911</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [18. oder 19]. 11. 1911</text>
             </navLabel>
          
          <content src="texts/L03629.xhtml"></content>
@@ -32001,7 +32002,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 20. 3. 1913</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [19. oder 20]. 3. 1913</text>
             </navLabel>
          
          <content src="texts/L03644.xhtml"></content>
@@ -32282,7 +32283,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, [28. 5. 1913?]</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [27. oder 28. 5. 1913?]</text>
             </navLabel>
          
          <content src="texts/L03643.xhtml"></content>
@@ -32302,7 +32303,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 24. 6. 1913</text>
+            <text>Felix Salten an Arthur Schnitzler, [23. oder 24]. 6. 1913</text>
             </navLabel>
          
          <content src="texts/L03561.xhtml"></content>
@@ -33074,7 +33075,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, [7.?] 12. 1914</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [6. oder 7]. 12. 1914</text>
             </navLabel>
          
          <content src="texts/L03645.xhtml"></content>
@@ -33699,7 +33700,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 31. 7. 1916</text>
+            <text>Felix Salten an Arthur Schnitzler, [30. oder 31]. 7. 1916</text>
             </navLabel>
          
          <content src="texts/L03573.xhtml"></content>
@@ -34039,7 +34040,7 @@
          
          <navLabel>
             
-            <text>Arthur und Olga Schnitzler an Richard Beer-Hofmann, 11. 6. 1917</text>
+            <text>Arthur und Olga Schnitzler an Richard Beer-Hofmann, 1[1]. 6. 1917</text>
             </navLabel>
          
          <content src="texts/L02262.xhtml"></content>
@@ -35432,7 +35433,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 29. 3. 1922</text>
+            <text>Felix Salten an Arthur Schnitzler, [28. oder 29]. 3. 1922</text>
             </navLabel>
          
          <content src="texts/L03576.xhtml"></content>
@@ -35452,7 +35453,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, [19?]. 4. 1922</text>
+            <text>Felix Salten an Arthur Schnitzler, [18. oder 19?]. 4. 1922</text>
             </navLabel>
          
          <content src="texts/L03578.xhtml"></content>
@@ -35462,7 +35463,7 @@
          
          <navLabel>
             
-            <text>Felix Salten an Arthur Schnitzler, 21. 4. 1922</text>
+            <text>Felix Salten an Arthur Schnitzler, [20. oder 21]. 4. 1922</text>
             </navLabel>
          
          <content src="texts/L03579.xhtml"></content>
@@ -35623,7 +35624,7 @@
          <navLabel>
             
             <text>Arthur Schnitzler an Richard Beer-Hofmann, [zwischen 10. und
-               28. 8.] 1922</text>
+               28. 8.?] 1922</text>
             </navLabel>
          
          <content src="texts/L02391.xhtml"></content>
@@ -35759,17 +35760,7 @@
          <content src="texts/L02399.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L03758" playOrder="3549">
-         
-         <navLabel>
-            
-            <text>Arthur Schnitzler an Stefan Zweig, 29. 5. 1923</text>
-            </navLabel>
-         
-         <content src="texts/L03758.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L02400" playOrder="3550">
+      <navPoint id="L02400" playOrder="3549">
          
          <navLabel>
             
@@ -35777,6 +35768,16 @@
             </navLabel>
          
          <content src="texts/L02400.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L03758" playOrder="3550">
+         
+         <navLabel>
+            
+            <text>Arthur Schnitzler an Stefan Zweig, 29. 5. 1923</text>
+            </navLabel>
+         
+         <content src="texts/L03758.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02401" playOrder="3551">
@@ -35823,7 +35824,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 12. 7. 1923</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [11. oder 12]. 7. 1923</text>
             </navLabel>
          
          <content src="texts/L03666.xhtml"></content>
@@ -36114,7 +36115,7 @@
          
          <navLabel>
             
-            <text>Arthur Schnitzler an Hugo Hofmannsthal, [5?.] 11. 1924</text>
+            <text>Arthur Schnitzler an Hugo Hofmannsthal, 6. 11. 1924</text>
             </navLabel>
          
          <content src="texts/L02419.xhtml"></content>
@@ -36200,7 +36201,17 @@
          <content src="texts/L02425.xhtml"></content>
          </navPoint>
       
-      <navPoint id="L02426" playOrder="3593">
+      <navPoint id="L02427" playOrder="3593">
+         
+         <navLabel>
+            
+            <text>Hugo Hofmannsthal an Arthur Schnitzler, [27. oder 28]. 12. 1924</text>
+            </navLabel>
+         
+         <content src="texts/L02427.xhtml"></content>
+         </navPoint>
+      
+      <navPoint id="L02426" playOrder="3594">
          
          <navLabel>
             
@@ -36208,16 +36219,6 @@
             </navLabel>
          
          <content src="texts/L02426.xhtml"></content>
-         </navPoint>
-      
-      <navPoint id="L02427" playOrder="3594">
-         
-         <navLabel>
-            
-            <text>Hugo Hofmannsthal an Arthur Schnitzler, [28. 12.] 1924</text>
-            </navLabel>
-         
-         <content src="texts/L02427.xhtml"></content>
          </navPoint>
       
       <navPoint id="L02428" playOrder="3595">
@@ -36876,7 +36877,7 @@
          
          <navLabel>
             
-            <text>Stefan Zweig an Arthur Schnitzler, 21. 8. 1926</text>
+            <text>Stefan Zweig an Arthur Schnitzler, [20. oder 21]. 8. 1926</text>
             </navLabel>
          
          <content src="texts/L03671.xhtml"></content>
@@ -38165,7 +38166,7 @@
          
          <navLabel>
             
-            <text>Stefan und Friderike Zweig an Arthur Schnitzler, [18. 2. 1931?]</text>
+            <text>Stefan und Friderike Zweig an Arthur Schnitzler, [17. oder 18. 2. 1931?]</text>
             </navLabel>
          
          <content src="texts/L03677.xhtml"></content>
